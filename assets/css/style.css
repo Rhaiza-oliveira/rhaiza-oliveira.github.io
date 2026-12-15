@@ -135,6 +135,18 @@ p.gray {/*parágrafo*/
     border-width: 5px;
     border-color: var(--ambar);
 }
+
+
+#aboutMe .icon {
+    width: 44px;
+    height: 44px;
+    transition: transform 0.2s ease;
+}
+
+#aboutMe a:hover .icon {
+    transform: translateY(-3px) scale(1.1);
+}
+
 /* section aboutMe fim*/
 /* section skills/interests inicio */
 #skills,
