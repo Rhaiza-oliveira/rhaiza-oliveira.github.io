@@ -189,6 +189,13 @@ p.gray {/*parágrafo*/
     color: var(--destaque);
 }
 
+#skills .icon,
+#interests .icon {
+    width: 56px;
+    height: 56px;
+    margin-bottom: 8px;
+}
+
 #interests .textCenter h3 {
     color: var(--destaque);
 }
