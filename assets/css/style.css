@@ -289,13 +289,7 @@ p.black {/*parágrafo*/
     margin-top: 50px;
     margin-bottom: 40px;
 }
-.portfolioImg img {
-    width: 100%;
-    border-radius: 10px;
-}
-.portfolioImg {
-    padding: 20px;
-}
+
 /* section projects fim */
 /* footer inicio*/
 
@@ -315,6 +309,69 @@ p.black {/*parágrafo*/
 #interests .all > .textCenter:hover {
     transform: translateY(-6px);
     box-shadow: 0 12px 24px rgba(31, 78, 95, 0.22);
+}
+
+.projeto {
+    background-color: #FBF4E8;
+    border-top: 4px solid var(--ambar);
+    border-radius: 14px;
+    margin: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 14px rgba(31, 78, 95, 0.12);
+    text-align: left;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.projeto:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 24px rgba(31, 78, 95, 0.22);
+}
+
+.projeto img {
+    width: 100%;
+    display: block;
+}
+
+.projeto-corpo {
+    padding: 16px 18px 20px;
+}
+
+.projeto h3 {
+    color: var(--destaque);
+    font-size: 20px;
+}
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    padding: 0;
+    margin: 12px 0;
+    list-style: none;
+}
+
+.tags li {
+    background-color: var(--escuro);
+    color: var(--texto-claro);
+    border-radius: 20px;
+    padding: 2px 12px;
+    font-size: 13px;
+}
+
+.projeto-links a {
+    display: inline-block;
+    margin-right: 8px;
+    padding: 6px 16px;
+    border: 2px solid var(--escuro);
+    border-radius: 8px;
+    color: var(--escuro);
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.projeto-links a:hover {
+    background-color: var(--escuro);
+    color: var(--texto-claro);
 }
 
 footer {
