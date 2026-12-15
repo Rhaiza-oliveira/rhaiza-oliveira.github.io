@@ -1,16 +1,59 @@
 @media screen and (max-width: 680px) {
-    .all {
-        display: flex;
+    body {
+        padding: 0 12px;
+    }
+
+    header .all {
         flex-direction: column;
+        gap: 8px;
     }
-    h1, h2 {
-        font-size: 1rem;
-    }
+
     nav ul {
-        display: block;
-        flex-direction: column;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px 16px;
+        padding: 0;
     }
-    .aboutMe .all {
+
+    #aboutMe h2,
+    #headerImg {
+        margin-top: 24px;
+    }
+
+    #headerImg {
+        margin-left: 0;
+        text-align: center;
+    }
+
+    #headerImg img {
+        width: 55%;
+    }
+
+    #skills .all,
+    #interests .all {
         grid-auto-flow: row;
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    #courses .text-center {
+        padding: 24px 16px;
+    }
+
+    #aboutMe > .all {
+        grid-auto-flow: row;
+    }
+
+    #headerImg {
+        margin-top: 0;
+    }
+
+    #aboutMe p {
+        text-align: left;
+    }
+
+    #projects .all {
+        grid-auto-flow: row;
+        gap: 16px;
     }
 }
